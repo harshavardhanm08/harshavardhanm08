@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=A855F7&center=true&vCenter=true&repeat=true&width=700&lines=Hey+there%2C+I'm+Harsha+Vardhan+%F0%9F%91%8B;3rd-Year+B.Tech+CSE+(AI)+(Expected+2028)+%40+Vignan's+IIT+%F0%9F%8E%93;Building+AI-Powered+Apps+%26+Intelligent+Systems+%F0%9F%A4%96;Full-Stack+Web+Developer+%26+DSA+Problem+Solver+%F0%9F%92%BB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=800&color=A855F7&center=true&vCenter=false&height=45&repeat=true&width=720&lines=Hey+there%2C+I'm+Harsha+Vardhan+%F0%9F%91%8B;3rd-Year+B.Tech+CSE+(AI)+(Expected+2028)+%40+Vignan's+IIT+%F0%9F%8E%93;Building+AI-Powered+Apps+and+Intelligent+Systems+%F0%9F%A4%96;Full-Stack+Web+Developer+and+DSA+Problem+Solver+%F0%9F%92%BB" alt="Typing SVG" />
   </a>
 </div>
 
